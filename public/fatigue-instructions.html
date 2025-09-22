@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instructions</title>
+  <link rel="stylesheet" href="/stylesheets/instructions.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <h2>CareLens</h2>
+      <nav>
+        <a href="/home.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!--Persona -->
+    <section id="instructions-section">
+      <h3>Instructions</h3>
+
+      <p class="imagine">
+        Meet <strong>Mr. Kumar</strong>,a 50-year-old man recovering from a stroke. His right hand has lost much of its strength 
+        and coordination, turning even simple tasks into uphill struggles. Today, he faces the challenge of opening jars,a routine 
+        action that now feels like a battle against slipping lids, weak grip, and frustrating setbacks. Each twist is a reminder of 
+        his condition, demanding patience, effort, and resilience.
+      </p>
+
+      <!-- Centered Persona Heading -->
+      <h4 class="persona-heading">Are you ready to experience a day in Mr. Kumar's life?</h4>
+    </section>
+
+    <!-- How to Play Card -->
+    <section class="how-to-play-container">
+      <h4 class="how-to-play-title">How to Play</h4>
+      <ol class="instructions-list">
+          <li>Hold the Spacebar to activate your grip to simulate only one hand is active at a time.</li>
+          <li>Click and drag the jar lids left or right to twist them open.</li>
+          <li>Some lids may slip back or your grip may fail, simulating weak hand strength.</li>
+          <li>Keep twisting until the progress bar reaches 100% and the jar opens.</li>
+          <li>Open all jars to complete the task.</li>
+      </ol>
+    </section>
+
+    <!-- User selection -->
+    <section id="user-selection">
+      <h3>Select User Type</h3>
+      <div class="user-options">
+        <div class="user-box" id="mouseUser" tabindex="0" role="button" aria-label="Mouse User">
+          <img src="/assets/mouse.png" alt="Mouse" />
+          Mouse User
+        </div>
+        <div class="user-box" id="keyboardUser" tabindex="0" role="button" aria-label="Keyboard User">
+          <img src="/assets/keyboard.png" alt="Keyboard" />
+          Keyboard User
+        </div>
+      </div>
+    </section>
+
+    <button id="startGameBtn" type="button">Try It</button>
+  </main>
+
+  <!-- Modal -->
+  <div id="userModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <div class="modal-content">
+      <h3 id="modalTitle">Are you ready?</h3>
+      <p id="modalDesc"></p>
+      <button id="closeModalBtn">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 CareLens. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/javascript/fatigue-instructions.js"></script>
+</body>
+</html>

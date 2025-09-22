@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulation Summary & Feedback</title>
+  <link rel="stylesheet" href="/stylesheets/summary.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <header role="banner">
+      <div class="header-container">
+        <h1>CareLens</h1>
+        <nav role="navigation" aria-label="Main Navigation">
+          <a href="/home.html" aria-label="Go to CareLens Home Page">Home</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Interaction summary -->
+      <section aria-label="Summary of interactions">
+        <h2>Interaction Summary</h2>
+        <ul id="summaryList" aria-live="polite" class="summary-list">
+          <!-- Summary items dynamically inserted here -->
+        </ul>
+      </section>
+
+      <!-- Feedback form -->
+      <section id="feedbackSection" aria-label="User feedback form">
+        <h2>Pause And Reflect</h2>
+        <form id="feedbackForm">
+          
+          <!-- Q1: Multiple Choice -->
+          <div class="question">
+            <label><strong>1. Was the simulation easy to follow and understand?</strong></label><br>
+            <label><input type="radio" name="q1" value="Yes" required> Yes</label>
+            <label><input type="radio" name="q1" value="No"> No</label>
+          </div>
+
+          <!-- Q2: Likert scale -->
+          <div class="question">
+            <label><strong>2. How challenging did you find the activity?</strong></label><br>
+            <label><input type="radio" name="q2" value="1" required> 1 - Not at all</label>
+            <label><input type="radio" name="q2" value="2"> 2</label>
+            <label><input type="radio" name="q2" value="3"> 3</label>
+            <label><input type="radio" name="q2" value="4"> 4</label>
+            <label><input type="radio" name="q2" value="5"> 5 - Extremely challenging</label>
+          </div>
+
+          <!-- Q3: Open-ended -->
+          <div class="question">
+            <label for="q3"><strong>3. How did this activity make you feel and what did it help you realise about the experiences of care recipients?</strong></label><br>
+            <textarea id="q3" name="q3" rows="3" required></textarea>
+          </div>
+
+          <!-- Q4: Multiple Choice -->
+          <div class="question">
+            <label><strong>4. Would you recommend this simulation to others as a way to build empathy?</strong></label><br>
+            <label><input type="radio" name="q4" value="Yes" required> Yes</label>
+            <label><input type="radio" name="q4" value="No"> No</label>
+          </div>
+
+          <!-- Q5: Likert scale -->
+          <div class="question">
+            <label><strong>5. How realistic did the simulation feel compared to what a person with this condition might experience?</strong></label><br>
+            <label><input type="radio" name="q5" value="1" required> 1 - Not realistic</label>
+            <label><input type="radio" name="q5" value="2"> 2</label>
+            <label><input type="radio" name="q5" value="3"> 3</label>
+            <label><input type="radio" name="q5" value="4"> 4</label>
+            <label><input type="radio" name="q5" value="5"> 5 - Very realistic</label>
+          </div>
+
+          <button id="submitFeedbackBtn" type="submit">Submit</button>
+        </form>
+      </section>
+
+      <!-- Thank you message -->
+      <section
+        id="responseMessage"
+        tabindex="-1"
+        role="alert"
+        aria-live="assertive"
+        hidden
+        class="response-message"
+      >
+        <p><strong>Thank you for your feedback!</strong></p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <p>&copy; 2025 CareLens. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="/javascript/summary.js"></script>
+</body>
+</html>

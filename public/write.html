@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Parkinson's Perspective: Writing Task Simulation</title>
+    <link rel="stylesheet" href="/stylesheets/write.css">
+  </head>
+  <body>
+    <!--Top Button for navigation-->
+    <div class="top-buttons" role="navigation" aria-label="Simulation Page Navigation">
+      <button onclick="location.href='home.html'" aria-label="Go back to Home Page" tabindex="0">Home</button>
+    </div>
+
+  <main>
+  <!--Page Heading-->
+  <h1 class="title">Parkinson's Perspective: Writing Task Simulation</h1>
+  <!--Main Simulation card-->
+  <div class="writing-box" role="region" aria-labelledby="taskText">
+    <div class="write-container">
+      <div class="task-text" id="taskText">
+        Please Type This Sentence exactly: <br>
+        <em>"Living with Parkinson’s is undoubtedly challenging but I keep moving forward with hope and perseverance."</em>
+      </div>
+      <!--Writing area-->
+      <div class="writing-area" id="writingArea" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Type the sentence here" tabindex="0"></div>
+    </div>
+  </div>
+  <!--Timer-->
+  <div class="timer" id="timer" role="status" aria-live="polite">Time Left: 180s</div>
+  <!--Popup Message-->
+  <div class="popup" id="popup" role="alert" aria-live="assertive"></div>
+</main>
+    <script src="/javascript/write.js"></script>
+  </body>
+</html>

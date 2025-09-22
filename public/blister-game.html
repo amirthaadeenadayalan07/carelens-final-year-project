@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Living with Arthritis: Everyday Joint Struggles</title>
+  <link rel="stylesheet" href="/stylesheets/blister-game.css" />
+</head>
+<body>
+
+   <!--Top Button for navigation-->
+    <div class="top-buttons" role="navigation" aria-label="Simulation Page Navigation">
+      <button onclick="location.href='home.html'" aria-label="Go back to Home Page" tabindex="0">Home</button>
+    </div>
+
+  <!-- Main Heading Outside the Box -->
+  <h1 style="text-align: center; margin-top: 2rem;">Living with Arthritis: Everyday Joint Struggles</h1>
+
+  <!-- Container Box Only for Task UI -->
+  <main class="container">
+    <p id="status" aria-live="polite">Click on the pills to simulate popping them</p>
+
+    <div id="pillContainer">
+      <div class="row">
+        <div class="pill" data-index="0" tabindex="0" role="button" aria-label="Pill 1">1</div>
+        <div class="pill" data-index="1" tabindex="0" role="button" aria-label="Pill 2">2</div>
+        <div class="pill" data-index="2" tabindex="0" role="button" aria-label="Pill 3">3</div>
+      </div>
+      <div class="row">
+        <div class="pill" data-index="3" tabindex="0" role="button" aria-label="Pill 4">4</div>
+        <div class="pill" data-index="4" tabindex="0" role="button" aria-label="Pill 5">5</div>
+        <div class="pill" data-index="5" tabindex="0" role="button" aria-label="Pill 6">6</div>
+      </div>
+    </div>
+
+    <div id="progressBarContainer">
+      <div id="progressBar"></div>
+    </div>
+  </main>
+
+  <script src="/javascript/blister-game.js"></script>
+</body>
+</html>

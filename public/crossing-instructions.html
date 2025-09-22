@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blind Child Simulation Instruction</title>
+  <link rel="stylesheet" href="/stylesheets/instructions.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <h2>CareLens</h2>
+      <nav>
+        <a href="/home.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Persona -->
+    <section id="instructions-section">
+      <h3>Instructions</h3>
+
+      <p class="imagine">
+        Meet <strong>Noah</strong>, a 10-year old who was born blind. Crossing the street is a challenge every day. 
+        He relies on his ears, hands, and memory to detect obstacles and moving vehicles. He is learning to walk independently and 
+        every step requires careful decision-making, focus, and patience. Simple tasks become tests of courage and resilience, 
+        giving a glimpse into the world he navigates without sight.
+      </p>
+
+      <!-- Centered Persona Heading -->
+      <h4 class="persona-heading">Are you ready to experience a day in Noah’s life?</h4>
+    </section>
+
+    <!-- How to Play Card -->
+    <section class="how-to-play-container">
+      <h4 class="how-to-play-title">How to Play</h4>
+      <ol class="instructions-list">
+          <li>Use your keyboard or mouse to navigate across the street safely.</li>
+          <li>Pay attention to sound cues, obstacles, and traffic signals while moving.</li>
+          <li>Each decision requires careful timing and mistakes can slow progress or cause collisions.</li>
+          <li>Occasionally, unexpected obstacles will appear, testing your attention and spatial awareness.</li>
+          <li>Use the space bar to complete the task.</li>
+      </ol>
+    </section>
+
+    <!-- User selection -->
+    <section id="user-selection">
+      <h3>Select User Type</h3>
+      <div class="user-options">
+        <div class="user-box" id="mouseUser" tabindex="0" role="button" aria-label="Mouse User">
+          <img src="/assets/mouse.png" alt="Mouse" />
+          Mouse User
+        </div>
+        <div class="user-box" id="keyboardUser" tabindex="0" role="button" aria-label="Keyboard User">
+          <img src="/assets/keyboard.png" alt="Keyboard" />
+          Keyboard User
+        </div>
+      </div>
+    </section>
+
+    <button id="startGameBtn" type="button">Try It</button>
+  </main>
+
+  <!-- Modal -->
+  <div id="userModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <div class="modal-content">
+      <h3 id="modalTitle">Are you ready?</h3>
+      <p id="modalDesc"></p>
+      <button id="closeModalBtn">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 CareLens. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/javascript/crossing-instructions.js"></script>
+</body>        
+</html>

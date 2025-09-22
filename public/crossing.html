@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seeing through Darkness: Blind Child Road Crossing</title>
+  <link rel="stylesheet" href="stylesheets/crossing.css">
+</head>
+<body>
+  <!--Top Button for navigation-->
+  <div class="top-buttons" role="navigation" aria-label="Simulation Page Navigation">
+    <button onclick="location.href='home.html'" aria-label="Go back to Home Page" tabindex="0">Home</button>
+  </div>
+  <div class="pageContainer">
+    <!--Task title-->
+    <h1>Seeing through Darkness: Blind Child Road Crossing</h1>
+    <p class="instructions">Click the Button to start the simulation task.</p>
+  <!--Task box to simulate darkness-->
+    <div id="gameBox">
+      <div id="player"></div>
+
+      <!-- Overlay for messages -->
+      <div id="overlay" aria-label="Simulation overlay with instructions">
+        <div id="result">Get ready to begin the crossing simulation.</div>
+        <button onclick="startGame()" aria-label="Start the simulation task">Start Now</button>
+      </div>
+
+      <div id="progressContainer" aria-label="Simulate the progress bar">
+        <div id="progressBar"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="javascript/crossing.js"></script>
+</body>
+</html>

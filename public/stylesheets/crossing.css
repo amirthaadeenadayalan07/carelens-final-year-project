@@ -1,0 +1,135 @@
+ 
+/* Top Navigation Buttons*/
+.top-buttons {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.top-buttons button{
+    background-color: #2A5070;
+    color:#FAFAFA;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.top-buttons button:hover,
+.top-buttons button:focus{
+    background-color: #6FA3D1;
+    outline: 2px solid #FAFAFA;
+    outline-offset: 2px;
+    transform: translateY(-1px);
+}
+ 
+/* Task name and short intro*/
+ .pageContainer {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  color: #1C1C2D;
+}
+
+.instructions {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #1C1C2D;
+  line-height: 1.5;
+}
+
+/*Gamebox to simulate darkness while they listen to sounds*/
+#gameBox {
+  width: 500px;
+  height: 500px;
+  background:  #141414;
+  margin: 0 auto;
+  position: relative;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+#player {
+  width: 40px;
+  height: 40px;
+  background: #FAFAFA;
+  position: absolute;
+  top: 230px;
+  left: 230px;
+  border-radius: 50%;
+  opacity: 0;
+}
+
+/* short intsructions overlay*/
+#overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 80%; height: 50%;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FAFAFA;
+  font-size: 1.3rem;
+  flex-direction: column;
+  text-align: center;
+  padding: 50px;
+}
+
+/*Progress bar and container*/
+#progressContainer {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 20px;
+  background:  #141414;
+  border-radius: 10px;
+  overflow: hidden;
+  display: none;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: #4CAF50;
+  transition: width 0.3s ease;
+}
+
+/* bump simulation feedback animation */
+.shake {
+  animation: shakeAnim 0.4s;
+}
+
+/* color and shaking for accessibility (non-colour cues) to show users the progress*/
+@keyframes shakeAnim {
+  0%   { transform: translateX(0); background: red; }
+  25%  { transform: translateX(-5px); background: darkred; }
+  50%  { transform: translateX(5px); background: red; }
+  75%  { transform: translateX(-5px); background: darkred; }
+  100% { transform: translateX(0); background: #4CAF50; }
+}
+
+/* Start Now button*/
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #472A6F;
+  color: #FAFAFA;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+}

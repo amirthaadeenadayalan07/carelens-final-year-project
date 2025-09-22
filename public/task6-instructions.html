@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Dementia Shirt Button Instructions</title>
+  <link rel="stylesheet" href="/stylesheets/instructions.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <h2>CareLens</h2>
+      <nav>
+        <a href="/home.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!--Persona -->
+    <section id="instructions-section">
+      <h3>Instructions</h3>
+
+      <p class="imagine">
+        Meet <strong>Mr. Harris</strong>, 77 years old and living with dementia.Simple daily tasks, like buttoning his shirt, have become challenging. 
+        His memory lapses and confusion make it difficult to remember the correct order of buttons or how to coordinate his hands. 
+        Each attempt can be slow and uncertain, leaving him frustrated and hesitant. What was once automatic now requires patience, 
+        focus, and repeated effort, revealing the small but significant struggles of living with dementia.
+
+      </p>
+
+      <!-- Centered Persona Heading -->
+      <h4 class="persona-heading">Are you ready to experience a day in Mr. Harris's life?</h4>
+    </section>
+
+    <!-- How to Play Card -->
+    <section class="how-to-play-container">
+      <h4 class="how-to-play-title">How to Play</h4>
+      <ol class="instructions-list">
+          <li>Drag the button to attempt fastening into its hole.</li>
+          <li>Some buttons may slip, misalign, or require repeated attempts, simulating memory errors and motor difficulties.</li>
+          <li>Complete fastening all buttons before the timer runs out to finish the task.</li>
+          <li>Watch the messages on screen for guidance and explanations of each button’s behavior.</li>
+      </ol>
+    </section>
+
+    <!-- User selection -->
+    <section id="user-selection">
+      <h3>Select User Type</h3>
+      <div class="user-options">
+        <div class="user-box" id="mouseUser" tabindex="0" role="button" aria-label="Mouse User">
+          <img src="/assets/mouse.png" alt="Mouse" />
+          Mouse User
+        </div>
+        <div class="user-box" id="keyboardUser" tabindex="0" role="button" aria-label="Keyboard User">
+          <img src="/assets/keyboard.png" alt="Keyboard" />
+          Keyboard User
+        </div>
+      </div>
+    </section>
+
+    <button id="startGameBtn" type="button">Try It</button>
+  </main>
+
+  <!-- Modal -->
+  <div id="userModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <div class="modal-content">
+      <h3 id="modalTitle">Are you ready?</h3>
+      <p id="modalDesc"></p>
+      <button id="closeModalBtn">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 CareLens. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/javascript/task6-instructions.js"></script>
+</body>
+</html>

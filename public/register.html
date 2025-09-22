@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register</title>
+  <!--Link to register.css  external stylesheet-->
+  <link rel="stylesheet" href="/stylesheets/register.css" />
+</head>
+<body>
+  <!--Header: semantic landmark for main navigation-->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo">CareLens</div>
+    </nav>
+  </header>
+
+  <!--Main: semantic landmark for main content-->
+    <main>
+    <div class="main-wrapper">
+      <!-- WELCOME Image Carousel -->
+      <div class="welcome-box" role="region" aria-label="Website Introduction Photo Carousel">
+        <!--Accessible to keyboard and screen users.-->
+        <div class="carousel" tabindex="0" aria-roledescription="carousel" aria-live="polite">
+          <div class="carousel-track">
+            <!--Each image description is given for screen readers.-->
+            <img src="/assets/image1.jpg" alt="Caregiver taking care of patient" aria-label="Slide 1 of 4">
+            <img src="/assets/image2.jpg" alt="Caregiver communicating with elderly patient" aria-label="Slide 2 of 4">
+            <img src="/assets/image3.jpg" alt="The word Empathy is expressed in block letters on screen" aria-label="Slide 3 of 4">
+            <img src="/assets/image4.jpg" alt="An elderly woman seated in a wheelchair facing backwards" aria-label="Slide 4 of 4">
+          </div>
+        </div>
+
+        <!--Overlay text with website name, and welcome message.-->
+        <div class="welcome-text">
+          <h1>Welcome To CareLens!</h1>
+          <p>
+            Step into their world, feel the weight of their daily struggles, and let Empathy
+            guide every choice you make.
+          </p>
+        </div>
+      </div>
+
+      <!-- Sign-Up Form -->
+      <div class="form-box" role="form" aria-labelledby="signup-title">
+        <h2 id="signup-title">Sign Up</h2>
+        <form id="registerForm" method="POST" action="/register" novalidate>
+          <!--Accessible form with labels, aria attributes-->
+          <!--Full Name-->
+          <label for="fullName">Full Name</label>
+          <input id="fullName" type="text" name="fullName" placeholder="Full Name" required autocomplete="name">
+          <!--Username-->
+          <label for="username">Username</label>
+          <input id="username" type="text" name="username" placeholder="Username" required autocomplete="username">
+          <!--Email-->
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="Email" required autocomplete="email">
+          <!--Phone Number-->
+          <label for="phoneNumber">Phone Number</label>
+          <input id="phoneNumber" type="tel" name="phoneNumber" placeholder="Phone Number" autocomplete="tel">
+          <!--Password Input-->
+          <label for="password">Password</label>
+          <input id="password" type="password" name="password" placeholder="Password" 
+                 aria-describedby="passwordHelp" required autocomplete="new-password">
+          <!--Password help is hidden default for layout purposes but can be accessible by screen readers.-->
+          <small id="passwordHelp" 
+          style="display:none; color:#999; font-size:0.875rem; margin-bottom:15px;">
+          - Must be at least 8 characters with one number.<br>
+          - Must include at least one uppercase letter.<br>
+          - Must include at least one special character
+        </small>
+          <!--Confirm Password-->
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" type="password" name="confirmPassword" placeholder="Confirm Password" 
+                 required autocomplete="new-password">
+
+          <!--Submit Button-->
+          <button type="submit">Register</button>
+
+          <!--Live status messages for errors/success of registration process-->
+          <p id="msg" role="status" aria-live="polite"></p>
+
+          <!--Link to login page for existing users-->
+          <p class="alt-link">
+            Already have an account? <a href="/login.html">Login here</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+  <!--linked with javascript page for keyboard navigation, form submission and auto scroll.-->
+  <script src="/javascript/register.js"></script>
+</body>
+</html>

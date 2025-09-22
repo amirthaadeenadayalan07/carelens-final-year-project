@@ -1,0 +1,123 @@
+ body { 
+    font-family: "Segoe UI", Arial, sans-serif; 
+    text-align: center; 
+    background-color: #FAFAFA;
+  }
+
+  /* Top Navigation Buttons*/
+.top-buttons {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.top-buttons button{
+    background-color: #2A5070;
+    color:#FAFAFA;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.top-buttons button:hover,
+.top-buttons button:focus{
+    background-color: #6FA3D1;
+    outline: 2px solid #FAFAFA;
+    outline-offset: 2px;
+    transform: translateY(-1px);
+}
+
+/*Game container*/
+  #game { 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    margin-top: 20px;
+  }
+/* Shirt container */
+  #shirt {
+  position: relative; 
+  background: url(/assets/shirt.png) no-repeat center center;
+  background-size: 120% auto;
+  width: 500px;
+  height: 460px;
+  padding: 15px;
+  border: 2px solid #525252;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+}
+/* Button container inside shirt*/
+#buttons { 
+  position: absolute;   
+  left: 42%;            
+  top: 125px;            
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;           
+}
+
+/* Individual draggable button styling*/
+.button {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: tomato;
+  cursor: grab;
+  text-align: center;
+  line-height: 20px;
+  color: #FAFAFA;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* shirt holes to drag buttons*/
+  .hole {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #141414;
+    background: #FAFAFA;
+    text-align: center;
+    line-height: 18px;   
+    font-weight: bold;
+    font-size: 12px;
+    margin: 5px 0; 
+  }
+  #shirt .hole:first-child {
+  margin-top: 250px;  
+}
+
+/* styles to differentiate correctly placed or misaligned buttons*/
+  .placed { background: tomato; color:#FAFAFA; }
+  .misaligned { border: 2px solid red; background: #fdd; }
+
+  /* timer and message styling*/
+  #timer { font-weight: bold; margin-top: 10px; }
+  #message { margin-top: 20px; font-weight: bold; color: #141414; min-height: 40px; }
+
+  /* Shake animation for buttons cannot be placed*/
+  .shake { animation: shake 0.4s; }
+  @keyframes shake {
+    0% { transform: translate(2px, 0); }
+    25% { transform: translate(-2px, 0); }
+    50% { transform: translate(2px, 0); }
+    75% { transform: translate(-2px, 0); }
+    100% { transform: translate(0,0); }
+  }
+
+ /* outline for the low-vision users*/
+  .focused {
+    outline: 3px solid yellow;
+    outline-offset: 3px;
+  }

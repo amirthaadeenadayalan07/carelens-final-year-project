@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiencing Dementia: Disorientation Challenge</title>
+  <link rel="stylesheet" href="/stylesheets/memory.css">
+</head>
+<body>
+  <main>
+   <!--Top Button for navigation-->
+  <div class="top-buttons" role="navigation" aria-label="Simulation Page Navigation">
+    <button onclick="location.href='home.html'" aria-label="Go back to Home Page" tabindex="0">Home</button>
+  </div>
+   <!--Simulation Activity Area-->
+  <h2>Experiencing Dementia: Disorientation Challenge</h2>
+  <p style="max-width: 600px; text-align: center; margin-top: 10px; color: #141414;">
+    Use the arrow keys Or WASD keys to move around the house and complete the task.
+  </p>
+  <div id="maze" role="application" aria-label="Interactive House Maze" tabindex="0"></div>
+  <div id="status" aria-live="polite">Use arrow keys to move.</div>
+  <script src="/javascript/memory.js"></script>
+</main>
+</body>
+</html>

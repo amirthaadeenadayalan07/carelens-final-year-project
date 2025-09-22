@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+  <title>Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/home.css">
+</head>
+<body>
+  <!--Navigation-->
+  <header class="navbar" role="banner">
+    <div class="logo">CareLens</div>
+    <nav aria-label="Main Navigation">
+      <a href="/logout" class="logout" aria-label="Logout of your account">Logout</a>
+    </nav>
+  </header>
+
+  <!--Main Content-->
+  <main>
+    <h1> Welcome, <span id="username" aria-label="Username"></span>!</h1>
+
+    <section>
+      <h2>Top Picks For You</h2>
+      <div id="topPicks"aria-label="recommended top picks"></div>
+    </section>
+
+    <section>
+      <h2>Other Activities</h2>
+      <div id="otherActivities" aria-label="Other suggested activities"></div>
+    </section>
+
+    <!--Empathy Section-->
+    <section id="empathyDisplay">
+      <h2>Your Empathy Score Summary</h2>
+      <p><strong>Most Recent Reflection:</strong> <span id="feedback-text" aria-live="polite">-</span></p>
+      <p><strong>Empathy Demonstrated This Session:</strong> <span id="empathy-score" aria-live="polite">0</span></p>
+      <p><strong>Total Empathy Points Across All Activities:</strong> <span id="cumulative-score" aria-live="polite">0</span></p>
+      <p><strong>Your Current Empathy Level:</strong> <span id="empathy-level" aria-live="polite">-</span></p>
+    </section>
+
+    <!--Feedback Display Section-->
+    <section id="feedbackDisplay">
+      <h2>Your Reflection Responses</h2>
+      <ul id="feedbackList" aria-label="List of your feedback responses.">No responses yet</ul>
+    </section>
+  </main>
+
+  <!--Footer-->
+  <footer class="footer" role="contentinfo">
+    <p>2025 CareLens. All Rights Reserved.</p>
+  </footer>
+
+  <script src="/javascript/home.js" defer></script>
+</body>
+</html>

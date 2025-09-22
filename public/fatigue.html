@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Understanding Stroke Recovery: Everyday Challenges</title>
+  <link rel="stylesheet" href="/stylesheets/fatigue.css">
+</head>
+<body>
+   <!--Top Button for navigation-->
+  <div class="top-buttons" role="navigation" aria-label="Simulation Page Navigation">
+    <button onclick="location.href='home.html'" aria-label="Go back to Home Page" tabindex="0">Home</button>
+  </div>
+  <h1>Understanding Stroke Recovery: Everyday Challenges</h1>
+  <div id="instructions">Hold <b>SPACE</b> to grip. Drag lids to twist open.</div>
+   <!--Create Three Jars and Progress Bars-->
+  <div class="kitchen-frame">
+    <div id="message" role="alert" aria-live="assertive"></div>
+    <div class="jars-container">
+      <div class="jar easy" role="group" aria-label="Easy Jar, 0 percent opened">
+        <div class="jar-lid"></div>
+        <div class="jar-body"></div>
+        <span class="label">Easy</span>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+      <div class="jar medium" role="group" aria-label="Medium Jar, 0 percent opened">
+        <div class="jar-lid"></div>
+        <div class="jar-body"></div>
+         <span class="label">Medium</span>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+      <div class="jar hard" role="group" aria-label="Hard Jar, 0 percent opened">
+        <div class="jar-lid"></div>
+        <div class="jar-body"></div>
+         <span class="label">Hard</span>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="/javascript/fatigue.js"></script>
+</body>
+</html> 

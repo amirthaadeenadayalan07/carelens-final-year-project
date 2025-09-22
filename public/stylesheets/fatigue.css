@@ -1,0 +1,174 @@
+ body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #FAFAFA;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+/* Top Navigation Buttons*/
+.top-buttons {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.top-buttons button{
+    background-color: #2A5070;
+    color:#FAFAFA;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.top-buttons button:hover,
+.top-buttons button:focus{
+    background-color: #6FA3D1;
+    outline: 2px solid #FAFAFA;
+    outline-offset: 2px;
+    transform: translateY(-1px);
+}
+
+h1 {
+    margin: 20px 0 10px;
+    color: #222;
+}
+
+/* Instructions above the frame */
+#instructions {
+    background: rgba(255,255,255,0.95);
+    padding: 10px 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    margin-bottom: 12px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Kitchen frame background */
+.kitchen-frame {
+    position: relative;
+    width: 80%;
+    max-width: 1000px;
+    aspect-ratio: 16/9;
+    background: url("/assets/9166.jpg") no-repeat center center;
+    background-size: cover;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+}
+
+/* Overlay warning or success box inside the frame */
+#message {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.95);
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    font-size: 16px;
+    text-align: center;
+    display: none; 
+}
+
+/* Jars container row */
+.jars-container {
+display: flex;
+gap: 80px;
+transform: translateY(-30px); 
+}
+
+
+.jar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+    height: 200px;
+}
+
+.jar-body {
+    width: 100%;
+    height: 80%;
+    border-radius: 50px/25px;
+    border: 4px solid #6d4c1e;
+}
+
+
+/* Jar colors */
+.jar.easy .jar-body {
+    background: linear-gradient(to bottom, #9fd89f, #4f8c4f);
+    border-color: #356535;
+}
+.jar.medium .jar-body {
+    background: linear-gradient(to bottom, #e07373, #8a2a2a);
+    border-color: #661a1a;
+}
+.jar.hard .jar-body {
+    background: linear-gradient(to bottom, #f5e58d, #b79d2a);
+    border-color: #8a6d1a;
+}
+
+/* Lids */
+.jar-lid {
+    position: absolute;
+    top: -22px;
+    width: 110%;
+    height: 20%;
+    border-radius: 50%;
+    transform: rotate(0deg);
+    transition: transform 0.3s ease, top 0.8s ease, opacity 0.8s ease;
+    z-index: 2;
+}
+.jar.easy .jar-lid {
+    background: linear-gradient(to right, #eee, #bbb);
+    border: 3px solid #666;
+}
+.jar.medium .jar-lid {
+    background: linear-gradient(to right, #d4af37, #a47e1a);
+    border: 3px solid #7a5c12;
+}
+.jar.hard .jar-lid {
+    background: linear-gradient(to right, #666, #333);
+    border: 3px solid #111;
+}
+
+/* Lid opened animation */
+.jar-lid.opened {
+    top: 100%;
+    opacity: 0.3;
+    transform: rotate(0deg) scale(0.9);
+    z-index: 1;
+}
+
+/* Progress bar */
+.progress {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    margin-top: 10px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(to right, #4caf50, #2e7d32);
+    transition: width 0.2s;
+}

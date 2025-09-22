@@ -1,0 +1,951 @@
+[
+  {
+    "username": "Sally08",
+    "email": "sally1979@gmail.com",
+    "password": "$2b$10$bcUNv4juQqnLlp7r.Qr/8.W381ZxSsIrmCYuBhG6E870Iv93Jqe0O",
+    "profile": {
+      "caregiverType": "professional",
+      "years": "1_to_5",
+      "careTypes": [
+        "dementia",
+        "arthritis",
+        "mobility"
+      ]
+    }
+  },
+  {
+    "username": "amy07",
+    "email": "amy78@gmail.com",
+    "password": "$2b$10$nhHLqBn.cvwbngtvjtIg1uJjeYMuCpFmaYl4r6QImIUzc.vba8eni",
+    "profile": {
+      "caregiverType": "family",
+      "years": "1_to_5",
+      "careTypes": [
+        "dementia"
+      ]
+    }
+  },
+  {
+    "username": "Thomas11",
+    "email": "thomascares@gmail.com",
+    "password": "$2b$10$rTAHEGTKK9VwQcX.AuwXoO9H9fN44a7K5HHUdqytjiQloWMOJ1YlO",
+    "profile": {
+      "caregiverType": "professional",
+      "years": "1_to_5",
+      "careTypes": [
+        "dementia",
+        "arthritis",
+        "mobility"
+      ]
+    },
+    "results": [
+      {
+        "taskName": "parkinsons_writing",
+        "metrics": {
+          "typedChars": 95,
+          "missedKeystrokes": 13,
+          "backspaces": 41,
+          "freezeEvents": 1,
+          "timeTaken": 181
+        },
+        "timestamp": "2025-09-13T03:30:54.673Z"
+      },
+      {
+        "taskName": "pillPopping",
+        "metrics": {
+          "totalTimeSec": 39,
+          "globalClickCount": 87,
+          "painBreaks": 5,
+          "avgClicksPerPill": "14.5"
+        },
+        "timestamp": "2025-09-13T08:26:48.750Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T13:21:14.833Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T13:22:09.449Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 13,
+          "snaps": 4,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T13:23:05.468Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 6,
+          "snaps": 2,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T13:30:19.420Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 3,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T13:31:33.229Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 16,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T14:04:00.342Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-13T14:17:04.248Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 81,
+          "falseCrossAttempts": 0,
+          "crossingKeyPresses": 1,
+          "timeTaken": 49,
+          "success": true
+        },
+        "timestamp": "2025-09-13T15:36:19.065Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 70,
+          "failCount": 36,
+          "jarsOpened": 3,
+          "timeTaken": 18
+        },
+        "timestamp": "2025-09-14T11:15:20.577Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 51,
+          "failCount": 23,
+          "jarsOpened": 3,
+          "timeTaken": 18
+        },
+        "timestamp": "2025-09-14T11:15:53.192Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 83,
+          "failCount": 39,
+          "jarsOpened": 3,
+          "timeTaken": 14
+        },
+        "timestamp": "2025-09-14T11:21:52.710Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 42,
+          "failCount": 15,
+          "jarsOpened": 3,
+          "timeTaken": 11
+        },
+        "timestamp": "2025-09-14T11:22:23.896Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 33,
+          "failCount": 12,
+          "jarsOpened": 3,
+          "timeTaken": 9
+        },
+        "timestamp": "2025-09-14T11:27:28.677Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 34,
+          "failCount": 17,
+          "jarsOpened": 3,
+          "timeTaken": 12
+        },
+        "timestamp": "2025-09-14T11:42:30.906Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 33,
+          "failCount": 17,
+          "jarsOpened": 3,
+          "timeTaken": 10
+        },
+        "timestamp": "2025-09-14T12:15:57.479Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 68,
+          "exitConfusions": 3,
+          "wanderEvents": 8
+        },
+        "timestamp": "2025-09-14T14:00:45.556Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 109,
+          "exitConfusions": 3,
+          "wanderEvents": 17
+        },
+        "timestamp": "2025-09-14T14:55:19.691Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 62,
+          "exitConfusions": 3,
+          "wanderEvents": 8
+        },
+        "timestamp": "2025-09-14T15:16:53.077Z"
+      },
+      {
+        "taskName": "pillPopping",
+        "metrics": {
+          "totalTimeSec": 40,
+          "globalClickCount": 109,
+          "painBreaks": 3,
+          "avgClicksPerPill": "18.2"
+        },
+        "timestamp": "2025-09-14T16:35:58.823Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 29,
+          "falseCrossAttempts": 0,
+          "crossingKeyPresses": 1,
+          "timeTaken": 22,
+          "success": true
+        },
+        "timestamp": "2025-09-14T16:38:21.022Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 25,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-15T04:57:58.971Z"
+      },
+      {
+        "taskName": "pillPopping",
+        "metrics": {
+          "totalTimeSec": 60,
+          "globalClickCount": 100,
+          "painBreaks": 2,
+          "avgClicksPerPill": "16.7"
+        },
+        "timestamp": "2025-09-16T04:40:51.804Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 64,
+          "exitConfusions": 3,
+          "wanderEvents": 7
+        },
+        "timestamp": "2025-09-16T05:06:58.898Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 11,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-16T07:41:37.629Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 75,
+          "exitConfusions": 3,
+          "wanderEvents": 9
+        },
+        "timestamp": "2025-09-16T08:17:20.821Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 15,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-16T08:35:11.756Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 10,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-16T08:59:46.013Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 45,
+          "exitConfusions": 3,
+          "wanderEvents": 5
+        },
+        "timestamp": "2025-09-16T09:01:47.777Z"
+      },
+      {
+        "taskName": "pillPopping",
+        "metrics": {
+          "totalTimeSec": 37,
+          "globalClickCount": 87,
+          "painBreaks": 3,
+          "avgClicksPerPill": "14.5"
+        },
+        "timestamp": "2025-09-16T15:35:44.031Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 25,
+          "failCount": 9,
+          "jarsOpened": 3,
+          "timeTaken": 8
+        },
+        "timestamp": "2025-09-18T13:12:25.832Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 20,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 33,
+          "success": false
+        },
+        "timestamp": "2025-09-18T14:27:12.771Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 92,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 17,
+          "success": false
+        },
+        "timestamp": "2025-09-18T14:34:18.293Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 66,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 15,
+          "success": false
+        },
+        "timestamp": "2025-09-18T14:40:48.444Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-19T07:39:21.682Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 62,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 8,
+          "success": false
+        },
+        "timestamp": "2025-09-19T08:32:42.383Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 85,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 10,
+          "success": false
+        },
+        "timestamp": "2025-09-19T10:04:22.816Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 47,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 8,
+          "success": false
+        },
+        "timestamp": "2025-09-19T10:06:36.115Z"
+      },
+      {
+        "taskName": "parkinsons_writing",
+        "metrics": {
+          "typedChars": 0,
+          "missedKeystrokes": 0,
+          "backspaces": 0,
+          "freezeEvents": 0,
+          "timeTaken": 181
+        },
+        "timestamp": "2025-09-19T17:51:34.161Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-19T18:04:30.283Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-19T18:05:33.235Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-20T03:59:19.773Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 11,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-20T04:03:29.138Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 34,
+          "falseCrossAttempts": 0,
+          "crossingKeyPresses": 1,
+          "timeTaken": 18,
+          "success": true
+        },
+        "timestamp": "2025-09-20T04:06:18.008Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 23,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 12,
+          "success": false
+        },
+        "timestamp": "2025-09-20T07:13:20.649Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-20T07:45:40.484Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 1505,
+          "exitConfusions": 3,
+          "wanderEvents": 1
+        },
+        "timestamp": "2025-09-21T15:40:47.049Z"
+      },
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 39,
+          "exitConfusions": 3,
+          "wanderEvents": 3
+        },
+        "timestamp": "2025-09-21T15:41:42.819Z"
+      },
+      {
+        "taskName": "parkinsons_writing",
+        "metrics": {
+          "typedChars": 40,
+          "missedKeystrokes": 2,
+          "backspaces": 0,
+          "freezeEvents": 0,
+          "timeTaken": 220
+        },
+        "timestamp": "2025-09-21T16:21:03.885Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 41,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 8,
+          "success": false
+        },
+        "timestamp": "2025-09-21T17:12:49.045Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 0,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-21T17:17:35.968Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 8,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-21T17:29:06.959Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 2,
+          "snaps": 0,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-21T17:30:00.960Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 33,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-21T17:32:46.631Z"
+      }
+    ],
+    "feedback": [
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "It was good to understand so many things arthrthis patients go through. I empathise for them ",
+          "q4": "Yes",
+          "q5": "3"
+        },
+        "empathyScore": 2,
+        "timestamp": "2025-09-14T16:36:35.378Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "2",
+          "q3": "I understand about blind child difficulty, it was struggle to finish and hard to understand i faced frustration along the way ",
+          "q4": "Yes",
+          "q5": "2"
+        },
+        "empathyScore": 3,
+        "timestamp": "2025-09-14T16:39:25.765Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "4",
+          "q3": "It was hard, I understand even buttoning a shirt is not easy for Dementia. I feel sorry for them.",
+          "q4": "Yes",
+          "q5": "3"
+        },
+        "empathyScore": 2,
+        "timestamp": "2025-09-15T04:58:45.047Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "I feel the pain of dementia patients when they try to dimple tasks like wearing their clothes it is quit hard to see them struggling with shirt, the diorientation, I can empathise with them now ",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 3,
+        "timestamp": "2025-09-16T08:52:57.376Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "yes ",
+          "q4": "Yes",
+          "q5": "1"
+        },
+        "empathyScore": 0,
+        "timestamp": "2025-09-16T09:00:04.190Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "2",
+          "q3": "Yes this is unbelievable ",
+          "q4": "Yes",
+          "q5": "3"
+        },
+        "empathyScore": 0,
+        "timestamp": "2025-09-16T09:02:07.900Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "During this simulation, I truly felt the struggle and pain that patients endure daily. It was humbling and made me more reflective about my own caregiving. I feel grateful for their resilience and realize the importance of patience, compassion, and providing consistent support. This experience has enlightened me to the emotional and physical challenges others face",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-19T10:05:59.844Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "During this simulation, I truly felt the struggle and pain that patients endure daily. It was humbling and made me more reflective about my own caregiving. I feel grateful for their resilience and realize the importance of patience, compassion. ",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-19T10:07:07.822Z"
+      }
+    ]
+  },
+  {
+    "username": "amirthu07",
+    "email": "amirthaadeena07@gmail.com",
+    "password": "$2b$10$dXIQD8lY.DnHFBSp.4sEyeoLH/iWc5LStxlBpVvBcPyED7l.6XbJO",
+    "profile": {
+      "caregiverType": "professional",
+      "years": "1_to_5",
+      "careTypes": [
+        "dementia",
+        "arthritis"
+      ]
+    }
+  },
+  {
+    "username": "saru",
+    "email": "sarah12@gmail.com",
+    "password": "$2b$10$XR9bsPDjQELkn86fVwEWwOJdMbGhvJ/BG0NDFkfn7oN9MC1H/FLLW",
+    "profile": {
+      "caregiverType": "professional",
+      "years": "more_than_5",
+      "careTypes": [
+        "dementia",
+        "arthritis"
+      ]
+    }
+  },
+  {
+    "username": "harris07",
+    "email": "harrismorgan07@gmail.com",
+    "password": "$2b$10$qG/8Q6owSAtgO/MDWQ9fHev79oPoNY8K5yBnptbdqs8YyIwDWzKLa",
+    "profile": {
+      "caregiverType": "family",
+      "years": "more_than_5",
+      "careTypes": [
+        "dementia",
+        "arthritis"
+      ]
+    },
+    "results": [
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 39,
+          "exitConfusions": 3,
+          "wanderEvents": 4
+        },
+        "timestamp": "2025-09-18T13:23:06.062Z"
+      },
+      {
+        "taskName": "pillPopping",
+        "metrics": {
+          "totalTimeSec": 39,
+          "globalClickCount": 100,
+          "painBreaks": 4,
+          "avgClicksPerPill": "16.7"
+        },
+        "timestamp": "2025-09-18T13:24:31.566Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 22,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-18T13:25:57.635Z"
+      },
+      {
+        "taskName": "parkinsons_writing",
+        "metrics": {
+          "typedChars": 161,
+          "missedKeystrokes": 29,
+          "backspaces": 57,
+          "freezeEvents": 2,
+          "timeTaken": 181
+        },
+        "timestamp": "2025-09-18T13:29:13.794Z"
+      }
+    ],
+    "feedback": [
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "4",
+          "q3": "This simulation gave me a deeper understanding of the daily struggles, pain, and frustration faced in caregiving. I felt both confused and overwhelmed at times, which was a humbling and reflective experience. It highlighted the importance of patience, resilience, and adaptability, while reminding me that compassion, trust, and nurturing bonds are central to quality caregiving. I became more aware of risks like stress and burnout, but also more grateful for the chance to learn, grow in empathy, and strengthen communication, listening, and nonverbal skills. Overall, it was insightful, validating, and encouraged ongoing professional development through education, perspective, and awareness.",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-18T13:23:30.166Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "5",
+          "q3": "This simulation gave me a deeper understanding of the daily struggles, pain, and frustration faced in caregiving. I felt both confused and overwhelmed at times, which was a humbling and reflective experience. It highlighted the importance of patience.",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-18T13:24:54.781Z"
+      }
+    ]
+  },
+  {
+    "username": "Meghu_s24",
+    "email": "meghan1999@gmail.com",
+    "password": "$2b$10$1sNJMq0LhKGmoYmJlCF.oeqWlcEEr/ZELjRaLizbi3RUpFp07hPEa",
+    "profile": {
+      "caregiverType": "family",
+      "years": "more_than_5",
+      "careTypes": [
+        "dementia",
+        "mobility"
+      ]
+    }
+  },
+  {
+    "username": "amy78",
+    "email": "deenaday002@mymail.sim.edu.sg",
+    "password": "$2b$10$jGGqqzUwIF7W3SvMspmEGefALopyCseaeViHfbcet4mKYS1gbLFoq"
+  },
+  {
+    "username": "johnny10",
+    "email": "timjohn@gmail.com",
+    "password": "$2b$10$iw3Czjq4QQyeZkZWpoGQku8t5z1/.Xcgtnxdirw2SiaJmvFzXLeFq"
+  },
+  {
+    "username": "jonasbro1",
+    "email": "nickjonas@gmail.com",
+    "password": "$2b$10$zk.WXQFQLJHlcFIuLLED6ua6z4DhXGRYDq.ox/ZbYN.8Pb6.R4YYa",
+    "profile": {
+      "caregiverType": "family",
+      "years": "1_to_5",
+      "careTypes": [
+        "mobility"
+      ]
+    },
+    "results": [
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 9,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-20T10:42:15.584Z"
+      }
+    ]
+  },
+  {
+    "username": "myuser01",
+    "email": "myfullname@gmail.com",
+    "password": "$2b$10$yZRteLZ/oU6iDMkg4aOVduE3N89i9SvpXXqMNY.D0.9hh/i3j3BoK",
+    "profile": {
+      "caregiverType": "family",
+      "years": "more_than_5",
+      "careTypes": [
+        "dementia",
+        "other"
+      ]
+    },
+    "results": [
+      {
+        "taskName": "dementia_disorientation",
+        "metrics": {
+          "timeTaken": 47,
+          "exitConfusions": 3,
+          "wanderEvents": 3
+        },
+        "timestamp": "2025-09-22T01:46:09.431Z"
+      },
+      {
+        "taskName": "dementia_buttoning",
+        "metrics": {
+          "drags": 18,
+          "snaps": 1,
+          "timeTaken": 45
+        },
+        "timestamp": "2025-09-22T01:49:04.054Z"
+      },
+      {
+        "taskName": "pillPopping",
+        "metrics": {
+          "totalTimeSec": 43,
+          "globalClickCount": 101,
+          "painBreaks": 0,
+          "avgClicksPerPill": "16.8"
+        },
+        "timestamp": "2025-09-22T01:51:25.654Z"
+      },
+      {
+        "taskName": "parkinsons_writing",
+        "metrics": {
+          "typedChars": 124,
+          "missedKeystrokes": 14,
+          "backspaces": 19,
+          "freezeEvents": 2,
+          "timeTaken": 201
+        },
+        "timestamp": "2025-09-22T01:55:25.478Z"
+      },
+      {
+        "taskName": "jarSimulation",
+        "metrics": {
+          "slipCount": 40,
+          "failCount": 19,
+          "jarsOpened": 3,
+          "timeTaken": 8
+        },
+        "timestamp": "2025-09-22T01:57:50.612Z"
+      },
+      {
+        "taskName": "blindPersonSimulation",
+        "metrics": {
+          "bumpCount": 32,
+          "falseCrossAttempts": 1,
+          "crossingKeyPresses": 1,
+          "timeTaken": 21,
+          "success": false
+        },
+        "timestamp": "2025-09-22T02:01:53.664Z"
+      }
+    ],
+    "feedback": [
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "I understand how daily struggles can feel overwhelming and exhausting. Yet, with compassion and patience, moments of connection and support become powerful. These experiences remind me to empathise deeply and appreciate resilience.",
+          "q4": "Yes",
+          "q5": "3"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-22T01:47:54.374Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "4",
+          "q3": "It must be difficult to cope with pain, confusion, and frustration every day. Caregiving shows me the importance of listening, communication, and trust. Such challenges are humbling, offering perspective and growth",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-22T01:49:22.621Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "Witnessing suffering highlights how helpless and isolated one can feel. At the same time, nurturing care and validation empower individuals to feel supported. This journey fosters gratitude, awareness, and stronger bonds.",
+          "q4": "Yes",
+          "q5": "5"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-22T01:51:49.731Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "3",
+          "q3": "The challenges faced are hard and emotionally draining, often leading to stress or burnout. Still, self-care and adaptability create balance and resilience. Through reflection, I gain insight into the importance of compassion.",
+          "q4": "Yes",
+          "q5": "4"
+        },
+        "empathyScore": 5,
+        "timestamp": "2025-09-22T01:57:30.940Z"
+      },
+      {
+        "text": {
+          "q1": "Yes",
+          "q2": "5",
+          "q3": "yes",
+          "q4": "Yes",
+          "q5": "3"
+        },
+        "empathyScore": 0,
+        "timestamp": "2025-09-22T02:02:05.803Z"
+      }
+    ]
+  }
+]

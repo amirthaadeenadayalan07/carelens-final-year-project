@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="/stylesheets/login.css">
+</head>
+<body>
+  <!--Header: semantic landmark for main navigation-->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo">CareLens</div>
+    </nav>
+  </header>
+  
+  <form id="loginForm" aria-labelledby="loginTitle" novalidate>
+    <h2>Welcome Back!</h2>
+    <!--Username input-->
+    <label for ="username">Username</label>
+    <input type="text" name="username" placeholder="Username" required aria-required="true" aria-describedby="usernameHelp"/>
+    <span id="usernameHelp" class="sr-only">Enter Your Username Here.</span>
+    <br/><br/>
+    <!--Password Input-->
+     <label for ="password">Password</label>
+    <input type="password" name="password" placeholder="Password" required aria-required="true" aria-describedby="passwordHelp"/>
+    <span id="passwordHelp" class="sr-only">Enter Your Password Here.</span>
+    <br/><br/>
+    <!--Submit button-->
+    <button type="submit">Login</button>
+
+  <!--Login message for screen readers-->
+  <p id="msg" role="alert" aria-live="assertive"></p>
+  <p>Don't have an account? <a href="/register.html">Register here</a></p>
+  </form>
+
+  <script src="/javascript/login.js"></script>
+</body>
+</html>
+

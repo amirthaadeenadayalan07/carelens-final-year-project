@@ -1,0 +1,226 @@
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Top Navigation Buuttons*/
+.top-buttons {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.top-buttons button{
+    background-color: #2A5070;
+    color:#FAFAFA;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.top-buttons button:hover,
+.top-buttons button:focus{
+    background-color: #6FA3D1;
+    outline: 2px solid #FAFAFA;
+    outline-offset: 2px;
+    transform: translateY(-1px);
+}
+
+/*Main Container for page content */
+.container {
+  max-width: 600px;
+  margin: 6rem auto;
+  padding: 1rem;
+  background: #FAFAFA;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/*Heading */
+h1 {
+  margin-bottom: 0.8rem;
+  color: #141414;
+}
+
+/*Pill conatiner layout */
+#pillContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+.row {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/*Pill styling */
+.pill {
+  width: 70px;
+  height: 70px;
+  background-color: #472A6F;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 70px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #FAFAFA;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s, box-shadow 0.2s ease;
+  position: relative;
+  outline: none; 
+}
+
+/*Popped Pill Styling */
+.pill.popped {
+  background-color: transparent;
+  border: 2px solid rgba(0, 0, 0, 0.4);
+  color: transparent;
+  cursor: default;
+}
+
+/*Keyboard focus styles */
+.pill:focus-visible {
+  outline: 3px solid #4caf50;
+  outline-offset: 2px;
+}
+
+/*slip highlight for keyboard interaction */
+.pill.slip-highlight {
+  outline: 3px solid red !important;
+  outline-offset: 2px;
+}
+
+/*Hover effect */
+.pill:hover:not(.popped) {
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}
+
+/*Progress Bar Container */
+#progressBarContainer {
+  width: 100%;
+  height: 20px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background-color: #4caf50;
+  transition: width 0.3s ease;
+}
+
+/*feedback section */
+#feedback,
+#logSummary {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+#logList {
+  list-style: none;
+  padding: 0;
+}
+
+/*blur effect */
+.blur-4 {
+  filter: blur(4px);
+}
+
+/*status text */
+#status {
+  margin-top: 1rem;
+  min-height: 1.5rem;
+}
+
+/*custom cursor */
+.cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(0,0,0,0.7);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1000;
+  animation: cursorTremor 0.15s infinite;
+}
+
+.cursor.paused {
+  opacity: 0.3;
+  transition: opacity 0.3s ease;
+}
+
+/*Hide native cursor */
+.hide-cursor,
+.hide-cursor * {
+  cursor: none !important;
+}
+
+/*Cursor tremor animation */
+@keyframes cursorTremor {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-1px, 1px); }
+  50% { transform: translate(1px, -1px); }
+  75% { transform: translate(-1px, -1px); }
+  100% { transform: translate(1px, 1px); }
+}
+
+textarea {
+  width: 100%;
+  max-width: 100%;
+  font-size: 1rem;
+  padding: 0.5rem;
+  resize: vertical;
+}
+
+/*Button styling */
+button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover,
+button:focus {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+}
+
+button:active {
+  background-color: #388e3c;
+}
+
+/*Respect user motion preferences by reducing intensity */
+@media (prefers-reduced-motion: reduce){
+  .cursor {
+    animation: cursorTremor 0.5s infinite;
+  }
+
+  .pill:hover:not(.popped){
+    transform: scale(1.02);
+    transition: transform 0.5s ease;
+  }
+}

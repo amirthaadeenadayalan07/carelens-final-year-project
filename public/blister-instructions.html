@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arthrithis Instructions</title>
+  <link rel="stylesheet" href="/stylesheets/instructions.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <h2>CareLens</h2>
+      <nav>
+        <a href="/home.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Persona -->
+    <section id="instructions-section">
+      <h3>Instructions</h3>
+
+      <p class="imagine">
+        Meet <strong>Mr. Tan</strong>, 65 years old and living with arthritis. His joints are stiff and 
+        his fingers ache constantly, turning simple tasks into real challenges. Today, he must take his daily medication, 
+        but the pills are sealed in a stubborn blister pack. His weak grip fights the rigid plastic, each push sending sharp 
+        reminders of his limitations. What should be a small, routine act becomes a test of patience, strength, and perseverance, 
+        giving a glimpse into the daily reality of living with arthritis.
+      </p>
+
+      <!-- Centered Persona Heading -->
+      <h4 class="persona-heading">Are you ready to experience a day in Mr. Tan’s life?</h4>
+    </section>
+
+    <!-- How to Play Card -->
+    <section class="how-to-play-container">
+      <h4 class="how-to-play-title">How to Play</h4>
+      <ol class="instructions-list">
+          <li>Click the pills in order to simulate popping them out.</li>
+          <li>Each pill requires multiple clicks to pop, simulating the difficulty arthritis care recipients face.</li>
+          <li>You may experience cursor tremors and slips to mimic real hand challenges.</li>
+          <li>Interaction will pause during a pain break and you can continue only after the pain has subsided.</li>
+          <li>Complete popping all pills to finish the task.</li>
+      </ol>
+    </section>
+
+    <!-- User selection -->
+    <section id="user-selection">
+      <h3>Select User Type</h3>
+      <div class="user-options">
+        <div class="user-box" id="mouseUser" tabindex="0" role="button" aria-label="Mouse User">
+          <img src="/assets/mouse.png" alt="Mouse" />
+          Mouse User
+        </div>
+        <div class="user-box" id="keyboardUser" tabindex="0" role="button" aria-label="Keyboard User">
+          <img src="/assets/keyboard.png" alt="Keyboard" />
+          Keyboard User
+        </div>
+      </div>
+    </section>
+
+    <button id="startGameBtn" type="button">Try It</button>
+  </main>
+
+  <!-- Modal -->
+  <div id="userModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <div class="modal-content">
+      <h3 id="modalTitle">Are you ready?</h3>
+      <p id="modalDesc"></p>
+      <button id="closeModalBtn">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 CareLens. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/javascript/blister-instructions.js"></script>
+</body>
+</html>

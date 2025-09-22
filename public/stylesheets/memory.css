@@ -1,0 +1,145 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+ /* Top Navigation Buttons*/
+.top-buttons {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.top-buttons button{
+    background-color: #2A5070;
+    color:#FAFAFA;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.top-buttons button:hover,
+.top-buttons button:focus{
+    background-color: #6FA3D1;
+    outline: 2px solid #FAFAFA;
+    outline-offset: 2px;
+    transform: translateY(-1px);
+}
+
+h2 {
+  margin: 0;
+}
+#maze {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  grid-template-rows: repeat(10, 40px);
+  gap: 2px;
+  margin-top: 20px;
+  position: relative;
+}
+.cell {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  background: #FAFAFA;
+  border: 1px solid #bdbdbd;
+  transition: background 0.3s ease;
+}
+.wall { background: #472A6F; transition: background 1s ease; }
+.player {
+  transition: transform 0.25s ease-in-out;
+}
+.exit { background: #FAFAFA; }
+#status {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #525252;
+  text-align: center;
+  visibility: hidden;
+}
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  animation: fadeIn 0.4s ease;
+}
+.modal-content {
+  background: #FAFAFA;
+  padding: 20px 30px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 300px;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  animation: popIn 0.4s ease;
+}
+.modal button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  background: #472A6F;
+  color: #FAFAFA;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* Bubble above player */
+.bubble {
+  position: absolute;
+  background: #FAFAFA;
+  border: 1px solid #333;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+  max-width: 160px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+  z-index: 10;
+  animation: fadeIn 0.3s ease;
+}
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.cell img {
+width: 100%;
+height: 100%;
+object-fit: contain;
+}
+
+/*Focus the outline for low vision users */
+.cell:focus-within{
+  outline: 2px solid #2A5070;
+  outline-offset: 2px;
+}
+
+/*To ensure modal buttons are keyboard-friendly */
+.modal button:focus{
+  outline: 2px solid #FAFAFA;
+}

@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/*Body Styling*/
+body {
+  background: linear-gradient(to right, #472A6F, #1C1C2D, #472A6F);
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: transparent;
+  padding: 15px 40px;
+  background: linear-gradient(to right, #472A6F, #1C1C2D, #472A6F);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   background: linear-gradient(to right, #472A6F, #1C1C2D, #472A6F);
+}
+
+.logo {
+  color:#FAFAFA;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Main Layout */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+
+.main-wrapper {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  height: auto; 
+  min-height: 80vh; 
+  background: rgba(28,28,45,0.55);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(28,28,45,0.4);
+}
+
+/* Carousel Image section*/
+.welcome-box {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  height: auto;
+  min-height: 400px;
+}
+
+.carousel {
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  height: 100%;
+  transition: transform 1s ease-in-out;
+}
+
+.carousel-track img {
+  flex-shrink: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Welcome box text overlay animation */
+@keyframes slideFadeIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -60%); 
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* gradient background for the text */
+.welcome-text {
+position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 75%;          
+  max-width: 900px;
+  min-height: 150px; 
+  background: rgba(28,28,45,0.4);
+  padding: 20px 40px; 
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(28,28,45,0.3);
+  text-align: center;
+  line-height: 1.5;
+  color: #FAFAFA;
+
+  /* Animation for the welcome text box */
+  animation: slideFadeIn 1s ease-out forwards;
+  animation-delay: 0.3s;
+  transition: transform 0.3s ease;
+}
+
+/* Welcome Text Box Heading */
+.welcome-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #FAFAFA;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4); 
+}
+
+/* Short Para about website */
+.welcome-text p {
+  font-size: 1.1rem;
+  color: #BDBDBD;
+  margin: 0 auto;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Form Section */
+.form-box {
+  flex: 1;
+  padding: 30px 50px 40px;
+  background: rgba(28,28,45,0.4);
+  backdrop-filter: blur(12px);
+  border-left: 1px solid rgba(28,28,45,0.18);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.form-box h2 {
+  color: #FAFAFA;
+  margin-bottom: 5px;
+  margin: 0 0 5px 0;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* Labels */
+.form-box label {
+  display: block;
+  margin-bottom: 6px;
+  color: #BDBDBD;
+  font-size: 0.9rem;
+}
+
+/* Inputs */
+.form-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #FAFAFA;
+  font-size: 0.95rem;
+  transition: border 0.3s, background 0.3s;
+}
+
+.form-box input::placeholder {
+  color: #F2F2F2;
+}
+
+/* For keyboard navigation users to check which form field they are in*/
+.form-box input:focus {
+  outline: none;
+  border: 1px solid #FAFAFA;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Button */
+.form-box button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #472A6F, #6C4BAF);
+  color: #FAFAFA;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.form-box button:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #2E1B45, #5A3D8C);
+}
+
+/* Feedback Status */
+#msg {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color:#FAFAFA;
+}
+
+.success, .error {
+  font-weight: 500;
+
+}
+
+/* Link to login page */
+.alt-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.alt-link a {
+  color: #FAFAFA;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.alt-link a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Daily Care with Dementia: Dressing and Shirt Orientation</title>
+    <link rel="stylesheet" href="/stylesheets/task6.css">
+  </head>
+  <body>
+    <!--Top Button for navigation-->
+    <div class="top-buttons" role="navigation" aria-label="Simulation Page Navigation">
+      <button onclick="location.href='home.html'" aria-label="Go back to Home Page" tabindex="0">Home</button>
+    </div>
+    <main>
+      <h2>Daily Care with Dementia: Dressing and Shirt Orientation</h2>
+      <p>Drag each button to the respective holes, to finish this task.</p>
+
+      <!--Timer with aria-live so screen readers can get updates-->
+      <div id="timer" aria-live="polite" aria-atomic="true"> Time Left: 45s</div>
+
+      <section id="game" role="application" aria-labelledby="task-title" aria-describedby="instructions">
+        <div id="shirt" role="group" aria-label="Shirt with buttonholes">
+          <div id="buttons" role="list" aria-label="Shirt buttons"></div>
+        </div>
+      </section>
+
+    <!--aria live to ensure updates are spoken-->
+    <div id="message" aria-live="assertive" aria-atomic="true"></div>
+  </main>
+    <script src="/javascript/task6.js"></script>
+  </body>
+</html>
